@@ -1,0 +1,15 @@
+Austin, TX
+Chicago, IL
+New York, NY
+San Francisco, CA
+Los Angeles, CA
+Seattle, WA
+Miami, FL
+Denver, CO
+Boston, MA
+Atlanta, GA
+Dallas, TX
+Phoenix, AZ
+Philadelphia, PA
+Nashville, TN
+Portland, OR
